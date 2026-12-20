@@ -162,6 +162,7 @@
 - [Autoclear ChatGPT History](https://github.com/adamlui/autoclear-chatgpt-history) - Auto-clear ChatGPT conversation history for increased privacy.
 - [ChatGPT Auto Refresh](https://github.com/adamlui/chatgpt-auto-refresh) - Keeps ChatGPT sessions fresh to avoid network errors and Cloudflare checks.
 - [ChatGPT Auto-Continue](https://github.com/adamlui/chatgpt-auto-continue) - Automatically clicks "Continue generating" when responses are cut off.
+- [AI Chat History Search](https://chromewebstore.google.com/detail/jhllfdbccclcdiafljibcabipbmkfoem) - Search indexed conversations from ChatGPT and other supported AI chat sites in Chrome.
 
 **Bookmarklets**
 
